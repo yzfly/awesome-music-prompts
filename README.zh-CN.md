@@ -37,6 +37,7 @@
 | **Google MusicFX** | [labs.google/fx/tools/music-fx](https://labs.google/fx/tools/music-fx) | Google 的文本转音乐工具，是 MusicLM 面向公众的继任者。 |
 | **Meta MusicGen / AudioCraft** | [github.com/facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | Meta 的开源可控音乐与音频生成库（MusicGen、AudioGen）。 |
 | **Riffusion** | [www.riffusion.com](https://www.riffusion.com) | 从文本生成音乐，支持基于歌词构建歌曲。 |
+| **AI Vocals Generator** | [aivocalsgenerator.com](https://aivocalsgenerator.com/) | 付费网页工具（每首 $4.99，含两个版本，无免费档）：贴带 `[Verse]` / `[Chorus]` 标签的歌词或一句描述加风格词生成整首歌，也可上传自己的伴奏，得到单独成轨的演唱或说唱人声。 |
 | **MusicLM**（研究） | [示例](https://google-research.github.io/seanet/musiclm/examples/) | Google 最初的研究模型，其公开体验版现已变为 [MusicFX](https://labs.google/fx/tools/music-fx)。 |
 
 ## 两种提示词范式

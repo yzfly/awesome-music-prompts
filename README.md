@@ -37,6 +37,7 @@ We encourage you to [add your own prompts](https://github.com/yzfly/awesome-musi
 | **Google MusicFX** | [labs.google/fx/tools/music-fx](https://labs.google/fx/tools/music-fx) | Google's text-to-music tool, the public successor to MusicLM. |
 | **Meta MusicGen / AudioCraft** | [github.com/facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | Meta's open-source library for controllable music and audio generation (MusicGen, AudioGen). |
 | **Riffusion** | [www.riffusion.com](https://www.riffusion.com) | Generates music from text and supports building songs from lyrics. |
+| **AI Vocals Generator** | [aivocalsgenerator.com](https://aivocalsgenerator.com/) | Paid web tool ($4.99 per song, two takes; no free tier): paste lyrics with `[Verse]` / `[Chorus]` tags or a one-line description plus a style in words to get a full song, or upload your own beat and get a sung or rapped vocal as a separate track. |
 | **MusicLM** (research) | [examples](https://google-research.github.io/seanet/musiclm/examples/) | Google's original research model; the public experiment is now [MusicFX](https://labs.google/fx/tools/music-fx). |
 
 ## Two Prompting Paradigms
