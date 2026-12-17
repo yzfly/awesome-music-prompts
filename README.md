@@ -101,6 +101,7 @@ We are the echoes... fading slow
 - For an instrumental-only track, leave the lyrics empty and rely entirely on the style box (or use `[Instrumental]`).
 - Tempo and key cues (e.g. `120 BPM`, `key of A minor`) in the style box help keep takes consistent.
 - For a per-genre starting point, [Suno Style Recipes](https://github.com/samuelgrupolimex-prog/ai-music-style-recipes) lists 564 styles, each with a style-box prompt, BPM, and Suno's weirdness and style-influence values (CC0).
+- For cross-model structure templates and runnable examples (covering Suno, Udio, and ACE Music v1 Flash), see the open-source [ACE Music v1 Flash & AI Music Prompt Cookbook](https://github.com/hokchoi/ace-music-v1-flash-prompt-cookbook) (MIT).
 
 ## Stable Audio Prompt Generation
 
